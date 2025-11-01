@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITSM - Proje Detayı</title>
+    <link rel="stylesheet" href="../CV.CSS">
+    <style>
+        .project-detail-page {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .project-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .project-header h1 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .project-header .tech-stack {
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .project-section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .project-section h2 {
+            color: #007bff;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #007bff;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(45deg, #007bff, #00d4ff);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+        }
+
+        .links-section {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .project-link {
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .github-link {
+            background: #24292e;
+            color: white;
+        }
+
+        .project-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="project-detail-page">
+        <a href="../cv.HTML" class="back-button">← Geri Dön</a>
+        
+        <header class="project-header">
+            <h1>ITSM (IT Service Management)</h1>
+            <div class="tech-stack">
+                <span class="tech-tag">.NET</span>
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">REST API</span>
+                <span class="tech-tag">Service Management</span>
+            </div>
+        </header>
+
+        <section class="project-section">
+            <h2>Proje Hakkında</h2>
+            <p>
+                Bu proje, .NET öğrenme yolculuğumdaki ilk projemdir. React.js teknolojisi kullanılarak 
+                geliştirilen temel bir IT Servis Yönetim Sistemi uygulamasıdır. Proje, modern web 
+                teknolojilerini öğrenme ve uygulama fırsatı sağlarken, gerçek bir iş sürecini 
+                modelleme deneyimi sunmuştur.
+            </p>
+        </section>
+
+        <section class="project-section">
+            <h2>Öne Çıkan Özellikler</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <h3>Ticket Yönetimi</h3>
+                    <p>IT destek taleplerinin oluşturulması ve takibi</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Kullanıcı Yönetimi</h3>
+                    <p>Rol tabanlı yetkilendirme sistemi</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Dashboard</h3>
+                    <p>Anlık servis durumu ve metrikler</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Raporlama</h3>
+                    <p>Servis performans analizleri ve raporları</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2>Kullanılan Teknolojiler</h2>
+            <ul>
+                <li>.NET Framework ve C#</li>
+                <li>React.js ve Modern JavaScript</li>
+                <li>RESTful API Mimarisi</li>
+                <li>Entity Framework</li>
+                <li>SQL Server</li>
+                <li>Bootstrap ve Responsive Design</li>
+            </ul>
+        </section>
+
+        <section class="project-section">
+            <h2>Öğrenme Çıktıları</h2>
+            <ul>
+                <li>Web API geliştirme ve RESTful servis tasarımı</li>
+                <li>Frontend-Backend entegrasyonu</li>
+                <li>Veritabanı tasarımı ve yönetimi</li>
+                <li>Modern JavaScript framework kullanımı</li>
+                <li>Responsive web tasarım prensipleri</li>
+            </ul>
+        </section>
+
+        <section class="project-section">
+            <h2>Bağlantılar</h2>
+            <div class="links-section">
+                <a href="https://github.com/veyselka/ITSM" class="project-link github-link" target="_blank">GitHub Repo</a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

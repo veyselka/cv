@@ -1,0 +1,738 @@
+/* Genel Ayarlar (Reset) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* HTML dosyasında tanımlanan font */
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f9; /* Hafif gri arka plan */
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Başlık Alanı (Header) */
+.header {
+    background-color: #2c3e50; /* Koyu mavi/gri */
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.header h2 {
+    font-size: 1.2em;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1em;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Ana İçerik Alanı (Container) */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr; /* Başlangıçta tek sütun (mobil görünüm) */
+    gap: 25px;
+}
+
+/* Ortak Bölüm Stilleri */
+.section, .card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.section h3, .card h3 {
+    color: #2c3e50;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+/* Deneyim ve Eğitim Stilleri */
+.job-item, .education-item {
+    margin-bottom: 20px;
+}
+
+.job-item h4, .education-item h4 {
+    color: #007bff;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.company, .degree {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.job-item ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    padding-left: 0;
+}
+
+/* İletişim Stilleri */
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info li {
+    margin-bottom: 8px;
+}
+
+/* Yetenekler Stilleri */
+.skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.skill-item {
+    margin-bottom: 15px;
+    opacity: 0;
+    animation: slideInRight 0.6s ease forwards;
+}
+
+.skill-name {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #2c3e50;
+    font-size: 0.95em;
+}
+
+.skill-bar {
+    height: 12px;
+    background: #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    border-radius: 6px;
+    width: 0;
+    position: relative;
+    animation: skillProgress 1.5s ease-out forwards;
+    transition: width 0.3s ease;
+}
+
+.skill-progress::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        45deg,
+        rgba(255,255,255,0.2) 25%,
+        transparent 25%,
+        transparent 50%,
+        rgba(255,255,255,0.2) 50%,
+        rgba(255,255,255,0.2) 75%,
+        transparent 75%,
+        transparent
+    );
+    background-size: 15px 15px;
+    animation: moveStripes 1s linear infinite;
+}
+
+.skill-item:nth-child(1) { animation-delay: 0.1s; }
+.skill-item:nth-child(2) { animation-delay: 0.2s; }
+.skill-item:nth-child(3) { animation-delay: 0.3s; }
+.skill-item:nth-child(4) { animation-delay: 0.4s; }
+.skill-item:nth-child(5) { animation-delay: 0.5s; }
+.skill-item:nth-child(6) { animation-delay: 0.6s; }
+
+/* Alt Bilgi (Footer) */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    color: #777;
+    font-size: 0.9em;
+    border-top: 1px solid #ddd;
+}
+
+/* Yabancı Dil Stilleri */
+.language-list {
+    padding: 10px 0;
+}
+
+.language-item {
+    margin-bottom: 20px;
+}
+
+.language-name {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.progress-bar {
+    background: #e0e0e0;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 5px 0;
+}
+
+.progress {
+    background: #007bff;
+    height: 100%;
+    border-radius: 10px;
+    transition: width 1.5s ease-in-out;
+    animation: progressAnimation 1.5s ease-in-out;
+}
+
+.level {
+    display: block;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Animasyonlar */
+@keyframes progressAnimation {
+    from { width: 0; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes skillProgress {
+    from { width: 0; }
+}
+
+@keyframes moveStripes {
+    0% { background-position: 0 0; }
+    100% { background-position: 15px 0; }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Header animasyonu */
+.header {
+    position: relative;
+    overflow: hidden;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        45deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        transparent
+    );
+    transform: rotate(45deg);
+    animation: shine 3s infinite;
+}
+
+@keyframes shine {
+    0% { transform: translateX(-100%) rotate(45deg); }
+    100% { transform: translateX(100%) rotate(45deg); }
+}
+
+/* Kart hover efektleri */
+.section, .card {
+    transition: all 1.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.section::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(0, 123, 255, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+    transition: all 1.5s ease;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.section:hover::before {
+    width: 300%;
+    height: 300%;
+    top: -100%;
+    left: -100%;
+}
+
+.section > * {
+    position: relative;
+    z-index: 1;
+}
+
+.contact-info:hover {
+    transform: perspective(1000px) rotateY(10deg) !important;
+    box-shadow: -15px 10px 25px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(145deg, #ffffff, #f5f5f5);
+}
+
+.experience:hover {
+    transform: perspective(1000px) rotateX(5deg) translateY(-10px) !important;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+}
+
+.education:hover {
+    transform: perspective(1000px) rotateX(-5deg) translateY(-10px) !important;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+}
+
+.languages:hover {
+    transform: perspective(1000px) rotateY(-10deg) !important;
+    box-shadow: 15px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.skills:hover {
+    transform: perspective(1000px) translateZ(30px) !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Işık efekti animasyonu */
+@keyframes lightMove {
+    0% {
+        background-position: -100% -100%;
+    }
+    100% {
+        background-position: 200% 200%;
+    }
+}
+
+.section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        45deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0) 45%,
+        rgba(255, 255, 255, 0.1) 50%,
+        rgba(255, 255, 255, 0) 55%,
+        transparent 100%
+    );
+    background-size: 200% 200%;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.section:hover::after {
+    opacity: 1;
+    animation: lightMove 2s infinite linear;
+}
+
+.skills .skill-item:hover .skill-progress {
+    transform: scaleX(1.02);
+    background: linear-gradient(90deg, #0056b3, #00a0ff);
+}
+
+/* Hover efektleri için ek gölgeler */
+.section::after, .card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    background: radial-gradient(
+        circle at center,
+        rgba(255,255,255,0.8) 0%,
+        rgba(255,255,255,0) 80%
+    );
+    pointer-events: none;
+}
+
+.section:hover::after, .card:hover::after {
+    opacity: 1;
+}
+
+/* Header için özel hover efekti */
+.header:hover .header-content {
+    animation: pulseHeader 1s ease infinite;
+}
+
+@keyframes pulseHeader {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+
+/* Footer için hover efekti */
+.footer:hover p {
+    transform: scale(1.1);
+    color: #007bff;
+}
+
+.footer p {
+    transition: all 0.3s ease;
+}
+
+/* Dil seviyesi için hover efekti */
+.language-item:hover .progress {
+    filter: brightness(1.2);
+    transform: scaleX(1.02);
+}
+
+/* Skill bar hover efekti */
+.skill-bar {
+    transition: all 1s ease;
+}
+
+.skill-bar:hover {
+    transform: scaleX(1.02);
+}
+
+.skill-bar:hover .skill-progress {
+    background: linear-gradient(90deg, #007bff, #00d4ff, #007bff);
+    background-size: 200% 100%;
+    animation: gradientMove 3s linear infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 100% 0%; }
+    100% { background-position: -100% 0%; }
+}
+
+.skill-item {
+    position: relative;
+}
+
+.skill-name {
+    transition: transform 0.8s ease, color 0.8s ease;
+}
+
+.skill-item:hover .skill-name {
+    transform: translateX(10px);
+    color: #007bff;
+}
+
+/* Header için özel efekt */
+.header-content {
+    transition: all 1.5s ease;
+}
+
+.header:hover .header-content {
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover Efektleri */
+.skill-tag {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.skill-tag:hover {
+    transform: translateY(-3px);
+    background-color: #007bff;
+    color: white;
+}
+
+.section, .card {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.header-content {
+    animation: fadeIn 1s ease-out forwards;
+}
+
+/* Projeler Bölümü Stilleri */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.project-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    min-height: 200px;
+}
+
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, #007bff, #00d4ff);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: 1;
+}
+
+.project-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 123, 255, 0.2);
+}
+
+.project-card:hover::before {
+    opacity: 0.9;
+}
+
+.project-card:hover .project-content {
+    transform: translateY(-5px);
+}
+
+.project-card:hover h4,
+.project-card:hover .project-brief,
+.project-card:hover .tech-tag {
+    color: white;
+}
+
+.project-card h4 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    transition: color 0.3s ease;
+}
+
+.project-brief {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 15px;
+    transition: color 0.3s ease;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.tech-tag {
+    background: rgba(0, 123, 255, 0.1);
+    color: #007bff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    transition: all 0.3s ease;
+}
+
+.project-item {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-item:hover {
+    transform: translateX(10px);
+    box-shadow: -10px 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.project-item.active {
+    background: linear-gradient(145deg, #007bff, #00a8ff);
+    color: white;
+}
+
+.project-item.active .tech-tag {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.tech-tag {
+    background: rgba(0, 123, 255, 0.1);
+    color: #007bff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    transition: all 0.5s ease;
+}
+
+.project-detail {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    display: none;
+    animation: slideIn 0.8s ease-out;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.project-description {
+    margin: 20px 0;
+    line-height: 1.6;
+    color: #666;
+}
+
+.project-highlights {
+    margin: 25px 0;
+}
+
+.project-highlights h5 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.project-highlights ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.project-highlights li {
+    margin: 8px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.project-highlights li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: #007bff;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #007bff, #00a8ff);
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.5s ease;
+}
+
+.project-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+/* Masaüstü ve Tablet Görünümü (Responsive Tasarım) */
+@media (min-width: 768px) {
+    .container {
+        grid-template-columns: 1fr 2fr;
+    }
+    
+    .contact-info {
+        grid-column: 1 / 2;
+        align-self: start;
+    }
+
+    .experience, .education {
+        grid-column: 2 / 3;
+    }
+
+    .languages {
+        grid-column: 1 / 2;
+    }
+
+    .skills, .projects {
+        grid-column: 1 / 3;
+    }
+}
+
+/* Mobil Görünüm için Projeler Düzenlemesi */
+@media (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .project-detail {
+        margin-top: 20px;
+    }
+}

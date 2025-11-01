@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hesap Makinası - Proje Detayı</title>
+    <link rel="stylesheet" href="../CV.CSS">
+    <style>
+        .project-detail-page {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .project-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .project-header h1 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .project-header .tech-stack {
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .project-section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .project-section h2 {
+            color: #007bff;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #007bff;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(45deg, #007bff, #00d4ff);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+        }
+
+        .links-section {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .project-link {
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .github-link {
+            background: #24292e;
+            color: white;
+        }
+
+        .project-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .calculator-preview {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .key-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .key-feature {
+            background: #e9ecef;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="project-detail-page">
+        <a href="../cv.HTML" class="back-button">← Geri Dön</a>
+        
+        <header class="project-header">
+            <h1>Windows Form Hesap Makinası</h1>
+            <div class="tech-stack">
+                <span class="tech-tag">C#</span>
+                <span class="tech-tag">.NET Framework</span>
+                <span class="tech-tag">Windows Forms</span>
+                <span class="tech-tag">UI Design</span>
+            </div>
+        </header>
+
+        <section class="project-section">
+            <h2>Proje Hakkında</h2>
+            <p>
+                C# kullanarak Windows Form uygulaması (.NET Framework) olarak geliştirilen bu hesap 
+                makinası, temel matematiksel işlemleri gerçekleştirebilen kullanıcı dostu bir arayüze 
+                sahiptir. Modern tasarımı ve işlevsel özellikleriyle günlük hesaplama ihtiyaçlarını 
+                karşılar.
+            </p>
+        </section>
+
+        <section class="project-section">
+            <h2>Öne Çıkan Özellikler</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <h3>Temel İşlemler</h3>
+                    <p>Toplama, çıkarma, çarpma, bölme</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Modern Arayüz</h3>
+                    <p>Kullanıcı dostu tasarım</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Hata Kontrolü</h3>
+                    <p>Sıfıra bölme ve diğer hata kontrolleri</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Klavye Desteği</h3>
+                    <p>Klavye kısayolları ile kullanım</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2>Matematiksel İşlevler</h2>
+            <div class="key-features">
+                <div class="key-feature">
+                    <h3>+</h3>
+                    <p>Toplama</p>
+                </div>
+                <div class="key-feature">
+                    <h3>-</h3>
+                    <p>Çıkarma</p>
+                </div>
+                <div class="key-feature">
+                    <h3>×</h3>
+                    <p>Çarpma</p>
+                </div>
+                <div class="key-feature">
+                    <h3>÷</h3>
+                    <p>Bölme</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2>Teknik Özellikler</h2>
+            <ul>
+                <li>Event-driven programlama</li>
+                <li>Windows Forms kontrolleri</li>
+                <li>Hesaplama algoritmaları</li>
+                <li>Exception handling</li>
+                <li>Kullanıcı giriş validasyonu</li>
+                <li>Responsive tasarım</li>
+            </ul>
+        </section>
+
+        <section class="project-section">
+            <h2>Kullanıcı Deneyimi</h2>
+            <ul>
+                <li>Sezgisel arayüz tasarımı</li>
+                <li>Görsel geri bildirimler</li>
+                <li>Kolay erişilebilir butonlar</li>
+                <li>Temiz ve düzenli görünüm</li>
+                <li>Hata mesajları ve uyarılar</li>
+                <li>Basit ve etkili kullanım</li>
+            </ul>
+        </section>
+
+        <section class="project-section">
+            <h2>Bağlantılar</h2>
+            <div class="links-section">
+                <a href="https://github.com/veyselka/HesapMakinasi" class="project-link github-link" target="_blank">GitHub Repo</a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Sitesi - Proje Detayı</title>
+    <link rel="stylesheet" href="../CV.CSS">
+    <style>
+        .project-detail-page {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .project-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .project-header h1 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .project-header .tech-stack {
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .project-section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .project-section h2 {
+            color: #007bff;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #007bff;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(45deg, #007bff, #00d4ff);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+        }
+
+        .links-section {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .project-link {
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .github-link {
+            background: #24292e;
+            color: white;
+        }
+
+        .project-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .screenshot {
+            width: 100%;
+            max-width: 800px;
+            border-radius: 10px;
+            margin: 20px auto;
+            display: block;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .timeline-item {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #007bff;
+        }
+
+        .timeline-item h3 {
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+
+        .implementation-details {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .code-snippet {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-family: monospace;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="project-detail-page">
+        <a href="../cv.HTML" class="back-button">← Geri Dön</a>
+        
+        <header class="project-header">
+            <h1>Kişisel CV Sitesi</h1>
+            <div class="tech-stack">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Responsive Design</span>
+            </div>
+        </header>
+
+        <section class="project-section">
+            <h2>Proje Hakkında</h2>
+            <p>
+                Bu proje, profesyonel deneyimlerimi, projelerimi ve yeteneklerimi sergilemek için 
+                tasarladığım kişisel CV sitesidir. Modern web teknolojileri kullanılarak geliştirilmiş, 
+                responsive tasarıma sahip, kullanıcı dostu bir portfolyo sitesidir.
+            </p>
+        </section>
+
+        <section class="project-section">
+            <h2>Özellikler</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <h3>Modern Tasarım</h3>
+                    <p>Çağdaş ve profesyonel görünüm</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Responsive Yapı</h3>
+                    <p>Tüm cihazlarda optimal görüntüleme</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Proje Detayları</h3>
+                    <p>Her proje için detaylı açıklamalar</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Kolay Navigasyon</h3>
+                    <p>Kullanıcı dostu gezinme yapısı</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2>Teknik Detaylar</h2>
+            <div class="implementation-details">
+                <h3>Kullanılan Teknolojiler:</h3>
+                <ul>
+                    <li>HTML5 semantic yapı</li>
+                    <li>CSS3 modern özellikler (Grid, Flexbox, Animations)</li>
+                    <li>JavaScript interaktif özellikler</li>
+                    <li>Responsive tasarım prensipleri</li>
+                    <li>Modern CSS metodolojileri</li>
+                    <li>Cross-browser uyumluluk</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2>Geliştirme Süreci</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Planlama ve Tasarım</h3>
+                    <p>UI/UX tasarımı ve içerik planlaması</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Frontend Geliştirme</h3>
+                    <p>HTML yapısı ve CSS stillerinin oluşturulması</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Responsive Tasarım</h3>
+                    <p>Farklı ekran boyutları için optimizasyon</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Test ve İyileştirme</h3>
+                    <p>Cross-browser testleri ve performans optimizasyonları</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2>Öğrenilen Dersler</h2>
+            <ul>
+                <li>Modern CSS tekniklerinin etkin kullanımı</li>
+                <li>Responsive tasarım prensiplerinin uygulanması</li>
+                <li>Performans optimizasyonu stratejileri</li>
+                <li>Kullanıcı deneyimi odaklı tasarım yaklaşımı</li>
+                <li>Proje organizasyonu ve kod yapılandırması</li>
+            </ul>
+        </section>
+
+        <section class="project-section">
+            <h2>Gelecek Geliştirmeler</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <h3>Dark Mode</h3>
+                    <p>Karanlık tema desteği</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Blog Bölümü</h3>
+                    <p>Teknik yazılar için blog alanı</p>
+                </div>
+                <div class="feature-item">
+                    <h3>İnteraktif Demolar</h3>
+                    <p>Proje demolarının entegrasyonu</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Çoklu Dil Desteği</h3>
+                    <p>İngilizce ve Türkçe dil seçenekleri</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2>Bağlantılar</h2>
+            <div class="links-section">
+                <a href="https://github.com/veyselka/cv-site" class="project-link github-link" target="_blank">GitHub Repo</a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
